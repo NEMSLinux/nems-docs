@@ -159,3 +159,8 @@ Changelogs
 - [Improvement] ``nems-ncc`` Central Command Tactical Display: Hardened the daily 4:00 AM reload routine with pre-flight network and system update verification to prevent blank timeout screens during morning outages, and introduced dynamic background polling to apply user wallpaper changes without refreshing the entire dashboard.
 
 - [Improvement] ``PNP4Nagios`` system resource usage has been optimized for lesser systems (such as Raspberry Pi) as it was using far too much CPU and I/O on such systems.
+
+
+- [Improvement] ``NEMS Central Command Tactical Overview`` Service problems would show as "HOST DOWN" in the Active Tactical Incidents pane. Fixed to "SERVICE PROBLEM". Also enhanced state verbiage on hosts when child services are experiencing problems.
+
+
