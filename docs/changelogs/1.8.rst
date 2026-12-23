@@ -163,4 +163,4 @@ Changelogs
 - [Improvement] ``NEMS Central Command Tactical Overview`` Service problems would show as "HOST DOWN" in the Active Tactical Incidents pane. Fixed to "SERVICE PROBLEM". Also enhanced state verbiage on hosts when child services are experiencing problems.
 
 - [Improvement] ``NEMS Central Command Tactical Overview`` now displays the service state information more clearly, and includes the check name.
-- [New Feature] ``NEMS Kiosk`` now supports audio over HDMI, along with basic speech. This means NEMS Central Command Tactical Overview running over HDMI supports direct audio to the connected display.
+- [New Feature] ``NEMS Kiosk`` now supports audio over HDMI, along with basic speech powered by `espeak-ng`. This means NEMS Central Command Tactical Overview running over HDMI supports direct audio to the connected display.
