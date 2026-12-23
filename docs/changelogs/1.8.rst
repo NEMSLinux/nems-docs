@@ -167,3 +167,5 @@ Changelogs
 - [New Feature] ``NEMS TTS`` integrates local neural text-to-speech (TTS) models and provides excellent voice quality to NEMS Central Command Tactical Overview running on a NEMS Kiosk (HDMI output directly from a NEMS Server, for example). The voice is user-selectable in NEMS System Settings Tool (TV Dashboard pane).
 
 - [Bug Fix] ``nems-plugins`` check_nems_osb had trouble parsing some timestamps, resulting in an unknown state. Fixed.
+
+- [Improvement] ``NEMS Configs`` Nagios now allows up to 4 minutes for a service check to run and 45 seconds for a host check. This will help with speedtests that take more than the previous default (2 minutes) to run.
