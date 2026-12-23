@@ -164,3 +164,4 @@ Changelogs
 
 - [Improvement] ``NEMS Central Command Tactical Overview`` now displays the service state information more clearly, and includes the check name.
 - [New Feature] ``NEMS Kiosk`` now supports audio over HDMI, along with basic speech powered by `espeak-ng`. This means NEMS Central Command Tactical Overview running over HDMI supports direct audio to the connected display.
+- [New Feature] ``NEMS TTS`` integrates local neural text-to-speech (TTS) models and provides excellent voice quality to NEMS Central Command Tactical Overview running on a NEMS Kiosk (HDMI output directly from a NEMS Server, for example). The voice is user-selectable in NEMS System Settings Tool (TV Dashboard pane).
